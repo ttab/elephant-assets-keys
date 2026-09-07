@@ -1,0 +1,10 @@
+version: "2"
+sql:
+- schema: "schema.sql"
+  queries: "queries.sql"
+  engine: "postgresql"
+  gen:
+    go:
+      out: "internal/postgres"
+      sql_package: "pgx/v5"
+      query_parameter_limit: 2
