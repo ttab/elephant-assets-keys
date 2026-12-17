@@ -6,10 +6,10 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/service/cloudfrontkeyvaluestore v1.25.1
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/ttab/elephant-assets-client v0.8.0
-	github.com/ttab/elephantine v0.34.0
-	github.com/ttab/eltest v0.6.0
-	github.com/ttab/mage v0.17.1
+	github.com/ttab/elephant-assets-client v0.8.1
+	github.com/ttab/elephantine v0.34.1
+	github.com/ttab/eltest v0.6.1
+	github.com/ttab/mage v0.17.2
 )
 
 require (
