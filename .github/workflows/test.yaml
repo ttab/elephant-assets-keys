@@ -1,0 +1,24 @@
+name: Run tests
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      # The store tests start their own Postgres through eltest, so the
+      # runner needs nothing beyond the Docker daemon it already has.
+      - name: Run go tests
+        run: |
+          go test ./...
